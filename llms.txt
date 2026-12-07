@@ -10,7 +10,7 @@ YourGP is owned by Dr John Deery and Dr Mel Deery. The group operates four gener
 - **Main phone**: (02) 6109 0000 (Crace, Denman Prospect, Lyneham)
 - **Garema Place phone**: (02) 6257 1000
 - **General enquiries**: admin@ygp.au
-- **GP recruitment enquiries**: dr.john.deery@ygp.au
+- **GP recruitment enquiries**: admin@ygp.au
 - **Scale**: 4 clinics, 40+ consulting rooms, 40,000+ patients per year
 - **DPA status**: Crace and Denman Prospect are in a Distribution Priority Area. Lyneham and Garema Place are not.
 
